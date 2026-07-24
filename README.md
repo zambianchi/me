@@ -9,11 +9,6 @@ Let's network! Feel free to reach out for collaborations or just a tech chat.
 
 ---
 
-### 📊 GitHub Analytics
-
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=zambianchi&layout=compact&theme=tokyonight)
----
-
 ### 🛠️ Tech Stack & Skills
 
 ![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white)
@@ -21,3 +16,5 @@ Let's network! Feel free to reach out for collaborations or just a tech chat.
 ![Angular](https://img.shields.io/badge/angular-%23DD0031.svg?style=for-the-badge&logo=angular&logoColor=white)
 ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white)
 ![RabbitMQ](https://img.shields.io/badge/RabbitMQ-FF6600?style=for-the-badge&logo=rabbitmq&logoColor=white)
+![NServiceBus](https://img.shields.io/badge/NServiceBus-E6D9A3?style=for-the-badge&logo=rabbitmq&logoColor=white)
+
