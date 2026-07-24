@@ -11,8 +11,6 @@ Let's network! Feel free to reach out for collaborations or just a tech chat.
 
 ### 📊 GitHub Analytics
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=zambianchi&show_icons=true&theme=tokyonight)
-
 ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=zambianchi&layout=compact&theme=tokyonight)
 ---
 
